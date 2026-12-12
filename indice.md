@@ -1,58 +1,51 @@
-## 📚 FASE 1: Fundamentos (Mês 1-2)
+# Índice da trilha AI Engineer
 
-### Matemática & Programação
-| Topico | Recursos |
-|--------|----------|
-| Álgebra Linear | Linear Algebra Done Right |
-| Cálculo | Calculus I & II |
-| Probabilidade | Introduction to Probability |
-| Python Básico | Courses / Books |
+## Fase 1 — Fundamentos
 
-### Machine Learning Básico
-- Supervised learning (regression, classification)
-- Unsupervised learning (clustering, dimensionality reduction)
-- Evaluation metrics & cross-validation
+- Álgebra linear
+- Cálculo
+- Probabilidade e estatística
+- Python, NumPy e pandas
+- [Detalhes da fase](curriculum/01-fundamentos/README.md)
 
----
+## Fase 2 — Machine Learning
 
-## 🧠 FASE 2: Deep Learning & Redes Neurais (Mês 2-4)
+- Regressão e classificação
+- Clustering e redução de dimensionalidade
+- Pré-processamento e features
+- Métricas e validação cruzada
+- [Teste e avaliação de modelos](curriculum/02-machine-learning/teste-modelos/README.md)
+- [Detalhes da fase](curriculum/02-machine-learning/README.md)
 
-### Redes Neurais Fundamentais
-- Perceptrons → MLPs
-- Backpropagation
-- Optimizers (SGD, Adam)
+## Fase 3 — Deep Learning
 
-### Avançado
-- CNNs para Computer Vision
-- RNNs/LSTMs/Transformers
-- Fine-tuning e transfer learning
+- Redes neurais e backpropagation
+- CNNs
+- RNNs e LSTMs
+- Transformers
+- [PyTorch, TensorFlow e Keras](curriculum/03-deep-learning/frameworks/README.md)
+- [Teste e avaliação de redes neurais](curriculum/03-deep-learning/teste-modelos/README.md)
+- [Detalhes da fase](curriculum/03-deep-learning/README.md)
 
----
+## Fase 4 — IA Generativa
 
-## 🎓 FASE 3: Áreas Especializadas (Mês 4-6)
+- Embeddings e busca semântica
+- RAG
+- Fine-tuning e adaptação
+- IA local
+- LangChain e sistemas multiagente
+- [Fine-tuning](curriculum/04-generative-ai/fine-tuning-modelos/README.md)
+- [RAG](curriculum/04-generative-ai/rag/README.md)
+- [IA local](curriculum/04-generative-ai/local-ai/README.md)
+- [LangChain e sistemas multiagente](curriculum/04-generative-ai/langchain-crewai/README.md)
+- [Detalhes da fase](curriculum/04-generative-ai/README.md)
 
-**Escolha foco inicial:** Computer Vision OR NLP
+## Fase 5 — MLOps e portfólio
 
-| Área | Tópicos |
-|------|---------|
-| Vision | Detection, Segmentation, Object tracking |
-| NLP | Transformers, BERT, Language Models |
-| Reinforcement Learning | Basics & Applications |
-
----
-
-## 💻 FASE 4: Projetos & Portfólio
-
-1. **Build projects** (mínimo 3-5) - um por área
-2. **Contribuir open-source** (GitHub)
-3. **Documentar** seu progresso
-
----
-
-## 🚀 FASE 5: Tópicos Avançados
-
-- Generative AI / Diffusion Models
-- LLMs & Fine-tuning
-- MLOps (CI/CD para ML)
+- Reprodutibilidade e versionamento
+- APIs e inferência
+- CI/CD para ML
+- Monitoramento
+- Bias e fairness
 - Sistemas de recomendação
-- Bias & Fairness
+- [Detalhes da fase](curriculum/05-mlops-portfolio/README.md)
