@@ -18,6 +18,16 @@ python exercicio-01-baseline/main.py
 
 Para criar e ativar um ambiente virtual, consulte os comandos Linux/macOS ou Windows PowerShell em [exercicios.md](../exercicios.md#executar).
 
+## Variação: divisões aleatórias repetidas
+
+Para repetir cinco divisões aleatórias dentro do conjunto de treino e comparar a média e o desvio-padrão do recall:
+
+```bash
+python exercicio-01-baseline/repeated_holdout.py
+```
+
+O conjunto de teste original continua reservado. O modelo é ajustado nele apenas uma vez, para a avaliação final. Esta abordagem é repeated holdout: as divisões podem sobrepor-se; não é validação cruzada k-fold.
+
 ## O que observar
 
 - A baseline `DummyClassifier` sempre prevê a classe mais comum.
