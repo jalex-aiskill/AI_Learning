@@ -1,3 +1,245 @@
-<html>
-<h2>titulo</h2>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JA — AI & MLOps Engineer | CV</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #111827;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --card: #f1f5f9;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --border: #cbd5e1;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .role {
+      margin: 0.25rem 0 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    button, a.btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 0.5rem 0.9rem;
+      border-radius: 0.5rem;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    section {
+      margin-top: 2rem;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin: 0 0 0.9rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.1rem 1.25rem;
+    }
+
+    .card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+    }
+
+    .period {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+
+    li { margin-bottom: 0.35rem; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    @media print {
+      .actions { display: none; }
+      body { background: #fff; color: #000; }
+      .card { break-inside: avoid; border-color: #cbd5e1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>JA (Nome Completo)</h1>
+        <p class="role">AI Engineer &amp; MLOps Engineer (Software / QA Background)</p>
+        <div class="meta">
+          <span>Portugal</span>
+          <span><a href="https://github.com/jalex-aiskill/AI_Learning" style="color:inherit;">github.com/jalex-aiskill/AI_Learning</a></span>
+          <span>email@exemplo.com</span>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" onclick="window.print()">Guardar / Imprimir PDF</button>
+      </div>
+    </header>
+
+    <section>
+      <h2>Resumo</h2>
+      <p>
+        Engenheiro com base em software, APIs, bases de dados relacionais e automação/QA, em transição
+        para <strong>AI Engineering</strong> e <strong>MLOps</strong>. Foco em transformar protótipos
+        em serviços reprodutíveis, avaliados e observáveis — combinando RAG, agentes com guardrails,
+        inferência local/híbrida e pipelines CI/CD com contentores.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projetos em Destaque</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Ops Runbook Copilot</h3>
+          <div class="period">FastAPI · RAG / Lexical Retriever · Eval Harness</div>
+          <p>
+            Assistente de triagem de incidentes com contrato JSON estruturado, dataset de avaliação
+            automatizado e medição de latência.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Evals</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Agentic Coding Gate (LangGraph)</h3>
+          <div class="period">Orquestração · Playwright · Sandbox</div>
+          <p>
+            Fluxo modular com validação determinística de entregas e testes automatizados em ambiente
+            isolado (Docker/Podman).
+          </p>
+          <div class="tags">
+            <span class="tag">LangGraph</span>
+            <span class="tag">QA Automation</span>
+            <span class="tag">Containers</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experiência</h2>
+      <div class="card">
+        <h3>Engenharia de Software / QA &amp; Automação</h3>
+        <div class="period">Ano Início – Presente</div>
+        <ul>
+          <li>Desenvolvimento e validação de APIs, integração de dados e automação de testes em ambientes Linux.</li>
+          <li>Padronização de processos, revisão técnica com Git e foco em reprodutibilidade e fiabilidade.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Competências Técnicas</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI &amp; LLM Systems</h3>
+          <p>RAG (chunking, BM25/vetores, reranking), avaliação de respostas, agentes, fine-tuning leve (LoRA/QLoRA).</p>
+        </div>
+        <div class="card">
+          <h3>MLOps &amp; Plataforma</h3>
+          <p>Python tipado, FastAPI, Git/GitHub Actions, Docker/Podman, PostgreSQL/pgvector, observabilidade e latência.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
 </html>
