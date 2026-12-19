@@ -1,0 +1,73 @@
+cd ~/dev/AI_Learning
+
+cat << 'EOF' > .gitignore
+# Ambientes virtuais e pacotes
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Python / Jupyter / Testes / Lint
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
+!*.pub.example
+
+# Dados pesados, modelos locais e artefactos de eval/tracing
+data/raw/
+models/
+weights/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.parquet
+runs/
+wandb/
+mlruns/
+phoenix_data/
+*.log
+
+# Frontend / QA (ex.: projetos React / Playwright)
+node_modules/
+.next/
+.vite/
+playwright-report/
+test-results/
+
+# Infraestrutura local (Terraform / Podman / Docker)
+.terraform/
+*.tfstate
+*.tfstate.*
+override.tf
+override.tfjson
+
+# Sistema operativo e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+EOF
